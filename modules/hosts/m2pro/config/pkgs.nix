@@ -22,7 +22,6 @@
       pkgs.lazygit
       pkgs.tuxedo
       pkgs.ghostty-bin
-      pkgs.pyenv
       pkgs.gnupg
       pkgs.pinentry_mac
       pkgs.step-cli
