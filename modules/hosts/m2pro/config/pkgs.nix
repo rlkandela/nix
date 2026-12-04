@@ -30,6 +30,7 @@
       pkgs.go
       pkgs.delve
       pkgs.iperf3
+      pkgs.age
       pkgs.secretspec
       pkgs.nerd-fonts.jetbrains-mono
       pkgs.kubernetes-helm
